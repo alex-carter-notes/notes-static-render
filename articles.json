@@ -10,5 +10,11 @@
   "title": "Blackjack Bankroll Basics: Variance, Session Budgets and Why Doubling Up Fails",
   "description": "How variance behaves in blackjack, how to size a session budget and a bet unit for small stakes, and why betting systems that double after a loss do not fix the house edge. A practical note for Austra",
   "date": "2026-11-25"
+ },
+ {
+  "slug": "what-happens-at-a-live-blackjack-table-step-by-step",
+  "title": "What Happens at a Live Blackjack Table, Step by Step",
+  "description": "How a live dealer blackjack table works: the studio, the shoe, the betting timer, the pace of play and the habits that keep a session under control.",
+  "date": "2026-12-02"
  }
 ]
