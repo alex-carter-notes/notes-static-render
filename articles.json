@@ -82,5 +82,11 @@
   "title": "What Deposit Fees and Withdrawal Limits Do to a Blackjack Bankroll: A Numbers Check",
   "description": "Blackjack's house edge is small, so payment fees can cost more than the game. Worked dollar examples for deposits, conversion, withdrawals and limits.",
   "date": "2026-12-02"
+ },
+ {
+  "slug": "provably-fair-or-lab-certified-how-a-blackjack-shuffle-is-checked-at-c",
+  "title": "Provably Fair or Lab-Certified? How a Blackjack Shuffle Is Checked at Crypto Casinos",
+  "description": "What provably fair blackjack actually proves, how server seeds, client seeds and nonces work, and how it compares with lab-tested RNG games and live dealer tables.",
+  "date": "2026-12-05"
  }
 ]

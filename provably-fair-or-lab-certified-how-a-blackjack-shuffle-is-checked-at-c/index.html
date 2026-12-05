@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Provably Fair or Lab-Certified? How a Blackjack Shuffle Is Checked at Crypto Casinos</title>
+<meta name="description" content="What provably fair blackjack actually proves, how server seeds, client seeds and nonces work, and how it compares with lab-tested RNG games and live dealer tables.">
+<meta name="author" content="Alex Carter">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alex-carter-notes.onrender.com/provably-fair-or-lab-certified-how-a-blackjack-shuffle-is-checked-at-c/">
+<style>body{font-family:Georgia,'Times New Roman',serif;line-height:1.7;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222;background:#fff}h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2rem}a{color:#1a5fb4}footer{margin-top:3rem;font-size:.85rem;color:#666}</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Provably Fair or Lab-Certified? How a Blackjack Shuffle Is Checked at Crypto Casinos</h1>
+<p><small>Alex Carter · <time datetime="2026-12-05">2026-12-05</time></small></p>
+<p>Every online blackjack game has to answer one question: how do you know the cards were not arranged against you? Traditional online casinos answer it with laboratory testing and a regulator. Many crypto casinos add a second answer, called provably fair, which lets the player check each shuffle personally.</p>
+<p>Both approaches appear side by side on most sites that offer <a href="https://best-blackjack-canada.com/crypto-blackjack/">bitcoin casino blackjack</a>, so it is worth understanding what each one guarantees and where each one stops.</p>
+<h2>How provably fair works</h2>
+<p>Before a round, the casino generates a secret value called the server seed and shows you only its hash, a fingerprint that cannot be reversed. You provide, or are assigned, a client seed. A counter called the nonce goes up by one with every round. The game combines the three, usually with a function such as HMAC-SHA256, and turns the result into a shuffled deck.</p>
+<p>When you change seeds, the casino reveals the old server seed. You can then hash it yourself, confirm that it matches the fingerprint shown earlier, and rebuild every deck you played from the three inputs. If the rebuilt decks match the hands you were dealt, the casino could not have changed the cards after seeing your bets.</p>
+<h2>What it does not prove</h2>
+<p>Provably fair confirms that the shuffle was fixed in advance. It says nothing about the rules printed on the table. A game that pays 6:5 on a natural, or where the dealer hits soft 17, has a higher house edge whether or not the shuffle is verifiable. It also says nothing about whether the casino will process a withdrawal on time. Those questions are answered by the terms, the licence and the operator's track record, not by cryptography.</p>
+<p>Verification is also only useful if someone does it. Most players never rotate their seed or run the check. Doing it once or twice on a new site, with the casino's own verifier and with an independent one, is a sensible habit.</p>
+<h2>Lab-certified RNG games</h2>
+<p>Blackjack titles from established game studios usually do not use provably fair. Instead, their random number generator and game logic are tested by independent laboratories such as GLI, iTech Labs or BMM, and the results are reported to the licensing authority. You cannot check each hand yourself, but you can look for the studio name in the game window and the test certificate on the casino or studio site. A known studio with certified games is a reasonable sign that the maths matches the published return to player.</p>
+<h2>Live dealer tables</h2>
+<p>Live blackjack streams a real dealer, real cards and a physical shoe from a studio. Fairness here rests on studio procedures, cameras and audits rather than on any code you can inspect. Look at the number of decks, how deep the cut card sits and how often the shoe is reshuffled, since these affect both the pace of the game and how much information the cards reveal.</p>
+<h2>A short checklist</h2>
+<ol>
+<li>Read the payout and dealer rules first, whatever the fairness method.</li>
+<li>For provably fair games, change your client seed and verify a few rounds.</li>
+<li>For studio games, check the provider and its certificate.</li>
+<li>Read the withdrawal terms before you deposit.</li>
+</ol>
+<h2>Responsible play</h2>
+<p>No fairness system removes the house edge. Set a budget, keep sessions short, and use the limits the site provides. If play stops being fun, ConnexOntario offers free, confidential help at 1-866-531-2600, and each province has its own support service.</p>
+<p><a href="https://best-blackjack-canada.com/crypto-blackjack/">https://best-blackjack-canada.com/crypto-blackjack/</a></p>
+</article>
+</main>
+<footer><a href="../">← All notes</a></footer>
+</body>
+</html>
