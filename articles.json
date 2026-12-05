@@ -88,5 +88,11 @@
   "title": "Provably Fair or Lab-Certified? How a Blackjack Shuffle Is Checked at Crypto Casinos",
   "description": "What provably fair blackjack actually proves, how server seeds, client seeds and nonces work, and how it compares with lab-tested RNG games and live dealer tables.",
   "date": "2026-12-05"
+ },
+ {
+  "slug": "le-mani-morbide-al-blackjack-come-giocare-un-asso-con-il-2-il-6-o-il-7",
+  "title": "Le mani morbide al blackjack: come giocare un asso con il 2, il 6 o il 7",
+  "description": "Cosa sono le mani morbide al blackjack, perché l'asso cambia le decisioni e come la strategia di base gioca i totali da asso-2 ad asso-9 contro ogni carta del banco.",
+  "date": "2026-12-05"
  }
 ]
